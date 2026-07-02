@@ -1,0 +1,386 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B11D78A229B7BC2A000B32D4 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = B11D78A129B7BC2A000B32D4 /* Info.plist */; };
+		B134522B29B79DD600FBD3B3 /* PaletteManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B134522629B79DD600FBD3B3 /* PaletteManager.swift */; };
+		B134526929B7A0C900FBD3B3 /* iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = B134526829B7A0C900FBD3B3 /* iOS.swift */; };
+		B134526C29B7A22D00FBD3B3 /* Preview Content in Resources */ = {isa = PBXBuildFile; fileRef = B134526B29B7A22D00FBD3B3 /* Preview Content */; };
+		B134526E29B7A53D00FBD3B3 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = B134526D29B7A53D00FBD3B3 /* Camera.swift */; };
+		B134527029B7A54200FBD3B3 /* PhotoLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B134526F29B7A54200FBD3B3 /* PhotoLibrary.swift */; };
+		B1477B6B29AF56FD00D1304E /* EmojiArtApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B6A29AF56FD00D1304E /* EmojiArtApp.swift */; };
+		B1477B6D29AF56FD00D1304E /* EmojiArtDocumentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B6C29AF56FD00D1304E /* EmojiArtDocumentView.swift */; };
+		B1477B6F29AF56FF00D1304E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1477B6E29AF56FF00D1304E /* Assets.xcassets */; };
+		B1477B7929AF574200D1304E /* EmojiArtModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B7829AF574200D1304E /* EmojiArtModel.swift */; };
+		B1477B7B29AF5A0300D1304E /* EmojiArtModel.Background.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B7A29AF5A0300D1304E /* EmojiArtModel.Background.swift */; };
+		B1477B7D29AF5AD200D1304E /* EmojiArtDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B7C29AF5AD200D1304E /* EmojiArtDocument.swift */; };
+		B1477B7F29AF5B7F00D1304E /* UtilityExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B7E29AF5B7F00D1304E /* UtilityExtensions.swift */; };
+		B1477B8129AF5C2D00D1304E /* UtilityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1477B8029AF5C2D00D1304E /* UtilityViews.swift */; };
+		B1E05E5829B1F0DA000E29F7 /* PaletteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E05E5729B1F0DA000E29F7 /* PaletteStore.swift */; };
+		B1E05E5D29B297B3000E29F7 /* PaletteEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E05E5A29B297B3000E29F7 /* PaletteEditor.swift */; };
+		B1E05E5E29B297B3000E29F7 /* PaletteChooser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E05E5B29B297B3000E29F7 /* PaletteChooser.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B11D78A129B7BC2A000B32D4 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B134522629B79DD600FBD3B3 /* PaletteManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PaletteManager.swift; sourceTree = "<group>"; };
+		B134526829B7A0C900FBD3B3 /* iOS.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = iOS.swift; sourceTree = "<group>"; };
+		B134526B29B7A22D00FBD3B3 /* Preview Content */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = folder; name = "Preview Content"; path = "EmojiArt/Preview Content"; sourceTree = SOURCE_ROOT; };
+		B134526D29B7A53D00FBD3B3 /* Camera.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		B134526F29B7A54200FBD3B3 /* PhotoLibrary.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PhotoLibrary.swift; sourceTree = "<group>"; };
+		B134527129B7B02100FBD3B3 /* EmojiArt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EmojiArt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1477B6A29AF56FD00D1304E /* EmojiArtApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiArtApp.swift; sourceTree = "<group>"; };
+		B1477B6C29AF56FD00D1304E /* EmojiArtDocumentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiArtDocumentView.swift; sourceTree = "<group>"; };
+		B1477B6E29AF56FF00D1304E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B1477B7829AF574200D1304E /* EmojiArtModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiArtModel.swift; sourceTree = "<group>"; };
+		B1477B7A29AF5A0300D1304E /* EmojiArtModel.Background.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiArtModel.Background.swift; sourceTree = "<group>"; };
+		B1477B7C29AF5AD200D1304E /* EmojiArtDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiArtDocument.swift; sourceTree = "<group>"; };
+		B1477B7E29AF5B7F00D1304E /* UtilityExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityExtensions.swift; sourceTree = "<group>"; };
+		B1477B8029AF5C2D00D1304E /* UtilityViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UtilityViews.swift; sourceTree = "<group>"; };
+		B1E05E5729B1F0DA000E29F7 /* PaletteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteStore.swift; sourceTree = "<group>"; };
+		B1E05E5A29B297B3000E29F7 /* PaletteEditor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PaletteEditor.swift; sourceTree = "<group>"; };
+		B1E05E5B29B297B3000E29F7 /* PaletteChooser.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PaletteChooser.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1477B6429AF56FD00D1304E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B134526329B79FF800FBD3B3 /* EmojiArt */ = {
+			isa = PBXGroup;
+			children = (
+				B11D78A129B7BC2A000B32D4 /* Info.plist */,
+				B134526F29B7A54200FBD3B3 /* PhotoLibrary.swift */,
+				B134526D29B7A53D00FBD3B3 /* Camera.swift */,
+				B134526B29B7A22D00FBD3B3 /* Preview Content */,
+				B134526829B7A0C900FBD3B3 /* iOS.swift */,
+				B134522629B79DD600FBD3B3 /* PaletteManager.swift */,
+				B1477B6C29AF56FD00D1304E /* EmojiArtDocumentView.swift */,
+				B1E05E5B29B297B3000E29F7 /* PaletteChooser.swift */,
+				B1E05E5A29B297B3000E29F7 /* PaletteEditor.swift */,
+				B1E05E5729B1F0DA000E29F7 /* PaletteStore.swift */,
+				B1477B6A29AF56FD00D1304E /* EmojiArtApp.swift */,
+				B1477B7C29AF5AD200D1304E /* EmojiArtDocument.swift */,
+				B1477B7A29AF5A0300D1304E /* EmojiArtModel.Background.swift */,
+				B1477B7829AF574200D1304E /* EmojiArtModel.swift */,
+				B1477B7E29AF5B7F00D1304E /* UtilityExtensions.swift */,
+				B1477B8029AF5C2D00D1304E /* UtilityViews.swift */,
+				B1477B6E29AF56FF00D1304E /* Assets.xcassets */,
+			);
+			path = EmojiArt;
+			sourceTree = "<group>";
+		};
+		B1477B5E29AF56FD00D1304E = {
+			isa = PBXGroup;
+			children = (
+				B134526329B79FF800FBD3B3 /* EmojiArt */,
+				B134527129B7B02100FBD3B3 /* EmojiArt.app */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B1477B6629AF56FD00D1304E /* EmojiArt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1477B7529AF56FF00D1304E /* Build configuration list for PBXNativeTarget "EmojiArt" */;
+			buildPhases = (
+				B1477B6329AF56FD00D1304E /* Sources */,
+				B1477B6429AF56FD00D1304E /* Frameworks */,
+				B1477B6529AF56FD00D1304E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EmojiArt;
+			productName = EmojiArt;
+			productReference = B134527129B7B02100FBD3B3 /* EmojiArt.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B1477B5F29AF56FD00D1304E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					B1477B6629AF56FD00D1304E = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = B1477B6229AF56FD00D1304E /* Build configuration list for PBXProject "EmojiArt" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B1477B5E29AF56FD00D1304E;
+			productRefGroup = B1477B5E29AF56FD00D1304E;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B1477B6629AF56FD00D1304E /* EmojiArt */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B1477B6529AF56FD00D1304E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B134526C29B7A22D00FBD3B3 /* Preview Content in Resources */,
+				B1477B6F29AF56FF00D1304E /* Assets.xcassets in Resources */,
+				B11D78A229B7BC2A000B32D4 /* Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B1477B6329AF56FD00D1304E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1477B8129AF5C2D00D1304E /* UtilityViews.swift in Sources */,
+				B1E05E5829B1F0DA000E29F7 /* PaletteStore.swift in Sources */,
+				B1E05E5D29B297B3000E29F7 /* PaletteEditor.swift in Sources */,
+				B134526929B7A0C900FBD3B3 /* iOS.swift in Sources */,
+				B134527029B7A54200FBD3B3 /* PhotoLibrary.swift in Sources */,
+				B1477B6D29AF56FD00D1304E /* EmojiArtDocumentView.swift in Sources */,
+				B1477B6B29AF56FD00D1304E /* EmojiArtApp.swift in Sources */,
+				B1477B7F29AF5B7F00D1304E /* UtilityExtensions.swift in Sources */,
+				B134522B29B79DD600FBD3B3 /* PaletteManager.swift in Sources */,
+				B1E05E5E29B297B3000E29F7 /* PaletteChooser.swift in Sources */,
+				B1477B7D29AF5AD200D1304E /* EmojiArtDocument.swift in Sources */,
+				B134526E29B7A53D00FBD3B3 /* Camera.swift in Sources */,
+				B1477B7929AF574200D1304E /* EmojiArtModel.swift in Sources */,
+				B1477B7B29AF5A0300D1304E /* EmojiArtModel.Background.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B1477B7329AF56FF00D1304E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B1477B7429AF56FF00D1304E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B1477B7629AF56FF00D1304E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-iOS";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"EmojiArt/Preview Content\"";
+				DEVELOPMENT_TEAM = 8PGZ5N4XCZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = EmojiArt/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera can be used to set the background of an EmojiArt document.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.addyung.projects.ios.EmojiArt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B1477B7729AF56FF00D1304E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-iOS";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"EmojiArt/Preview Content\"";
+				DEVELOPMENT_TEAM = 8PGZ5N4XCZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = EmojiArt/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera can be used to set the background of an EmojiArt document.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.addyung.projects.ios.EmojiArt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B1477B6229AF56FD00D1304E /* Build configuration list for PBXProject "EmojiArt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1477B7329AF56FF00D1304E /* Debug */,
+				B1477B7429AF56FF00D1304E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B1477B7529AF56FF00D1304E /* Build configuration list for PBXNativeTarget "EmojiArt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1477B7629AF56FF00D1304E /* Debug */,
+				B1477B7729AF56FF00D1304E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B1477B5F29AF56FD00D1304E /* Project object */;
+}
